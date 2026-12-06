@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="Play free online games — 1, 2, 3 & 4 player. No downloads, no sign-ups. 52 free browser games: puzzle, racing, board, arcade and .io." />
+    <link rel="icon" href="data:," />
+    <title>Play Free Online Games — 1, 2, 3 &amp; 4 Player Fun</title>
+    <style>
+      :root {
+        --bg: #0B0F1A;
+        --orange: #FF6B00;
+        --green: #00E676;
+        --text: #FFFFFF;
+        --muted: #CBD5E1;
+        --card: #121826;
+        --border: #232A3D;
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.5;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        min-height: 100dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 32px 20px 40px;
+      }
+      main {
+        width: 100%;
+        max-width: 680px;
+        text-align: center;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid var(--border);
+        background: var(--card);
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        padding: 7px 12px;
+        border-radius: 999px;
+        margin-bottom: 22px;
+      }
+      .badge i {
+        width: 8px; height: 8px; border-radius: 999px;
+        background: var(--green);
+        display: inline-block;
+        flex: none;
+      }
+      h1 {
+        margin: 0;
+        color: var(--orange);
+        font-size: clamp(2rem, 6vw, 3.35rem);
+        line-height: 1.08;
+        letter-spacing: -0.02em;
+        font-weight: 800;
+      }
+      .intro {
+        margin: 20px auto 0;
+        max-width: 560px;
+        font-size: clamp(1.05rem, 2.4vw, 1.2rem);
+        line-height: 1.65;
+        color: #E6EAF2;
+      }
+      .actions {
+        margin-top: 32px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 12px 22px;
+        border-radius: 10px;
+        font-size: 16px;
+        font-weight: 700;
+        text-decoration: none;
+        border: 1px solid transparent;
+        transition: transform .15s ease, background .15s ease, border-color .15s ease;
+      }
+      .btn:active { transform: scale(.98); }
+      .btn:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+      .btn-primary {
+        background: var(--orange);
+        color: #0B0F1A;
+      }
+      .btn-primary:hover { background: #ff7d1f; }
+      .btn-secondary {
+        background: transparent;
+        color: #fff;
+        border-color: #39415A;
+      }
+      .btn-secondary:hover { border-color: var(--orange); color: var(--orange); background: rgba(255,107,0,.06); }
+      .cats {
+        margin-top: 36px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+      }
+      .cats span {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--muted);
+        background: var(--card);
+        border: 1px solid var(--border);
+        padding: 7px 12px;
+        border-radius: 999px;
+      }
+      footer {
+        margin-top: 40px;
+        font-size: 13px;
+        color: #8A94AC;
+      }
+      footer a { color: #8A94AC; text-decoration: underline; text-underline-offset: 3px; }
+      footer a:hover { color: #fff; }
+
+      @media (max-width: 520px) {
+        .actions { flex-direction: column; }
+        .btn { width: 100%; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <main>
+        <div class="badge"><i aria-hidden="true"></i> fightinggame.online</div>
+
+        <h1>Play Free Online Games — 1, 2, 3 &amp; 4 Player Fun</h1>
+
+        <p class="intro">Play free online games — 1, 2, 3 &amp; 4 player. No downloads, no sign-ups. 52 free browser games: puzzle, racing, board, arcade and .io.</p>
+
+        <nav class="actions" aria-label="Main links">
+          <a class="btn btn-secondary" href="https://fightinggame.online">Home</a>
+          <a class="btn btn-primary" href="https://fightinggame.online/games/">Browse all games</a>
+          <a class="btn btn-secondary" href="https://fightinggame.online/gta-6/">GTA 6 hub</a>
+        </nav>
+
+        <div class="cats" aria-label="Game categories">
+          <span>Puzzle</span>
+          <span>Racing</span>
+          <span>Board</span>
+          <span>Arcade</span>
+          <span>.io</span>
+          <span>1–4 Player</span>
+        </div>
+
+        <footer>
+          <a href="https://fightinggame.online">fightinggame.online</a>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
